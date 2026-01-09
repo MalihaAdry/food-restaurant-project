@@ -258,15 +258,17 @@ opacity: 0.7;
 }
 
 #singlecard-box{
+    margin: 0 auto;
     width: 1056px;    
-    padding-left: 35% ;
+    
 }
 
 #singlecard-box .container{
     /* Frame 17 */
-width: 424px;
-height: 651px;
+
 /* Auto layout */
+margin-bottom: 10%;
+margin-top: 5%;
 display: flex;
 flex-direction: column;
 justify-content: center;
@@ -323,15 +325,15 @@ gap: 64;
 
 #endsection .info{
       /* Frame 21 */
-width: 700px;
-height: 250px;
+max-width : 600px;
+margin: 0 auto;
+/* height: 250px; */
 /* Auto layout */
 display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
 gap: 32;
-padding-left: 25%;
 
 
 
@@ -347,7 +349,8 @@ font-weight: 700;
 line-height: 40px;
 letter-spacing: 0%;
 text-align: center;
-margin-bottom: 14px;
+margin :5%;
+margin-bottom: 2%;
 display: flex;
 justify-content: center;
   }
@@ -369,13 +372,12 @@ opacity: 0.6;
 #endsection .frame{
     /* Frame 18 */
 height: 60px;
-margin-top: 0px;
+margin-top: 50px;
 /* Auto layout */
 display: flex;
 flex-direction: row;
 justify-content: center;
 align-items: center;
-padding: 30px 10px 30px 10px;
 box-sizing: border-box;
 border-bottom: solid rgba(16, 16, 16, 0.2);
 border-top: solid rgba(16, 16, 16, 0.2);
